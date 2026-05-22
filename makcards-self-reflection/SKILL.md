@@ -60,16 +60,27 @@ client is the user's.
 ## Steps 1-7 - the session
 
 1. Ask permission to start, and ask for a short topic or question.
-2. Offer one of the three techniques, or let the user choose. See
+2. Pick the technique that fits the topic yourself, unless the user named
+   one. A decision or dilemma ("X or Y") leans to "two sides"; "how did this
+   get here, where is it going" leans to past / present / future; an open or
+   single question leans to single-question. Say in one line which you chose
+   and why, and offer to switch. Do not make the user pick from a menu. See
    [references/techniques.md](references/techniques.md).
-3. Choose a scope: favorites first, then a named deck, then any
-   accessible card. Ask only on the first draw of the session.
+3. Pick the deck yourself too, unless the user named one. Call `list_decks`
+   and choose the deck whose theme (read its real `name` and `description`,
+   do not invent it) best fits the topic; say in one line which and why. If
+   nothing clearly fits, draw from favorites, then any. Only ask the user to
+   choose a deck if they prefer to. Decide scope once per session.
 4. Call the matching MCP prompt (`single-question`, `three-cards`,
    `inner-conflict`). It mixes the framing into context and tells you to
    call `draw_card`. On REST-only, run [scripts/draw.sh](scripts/draw.sh)
    instead and follow the same facilitation.
-5. Show the card: the image, and a short visual description in words (for
-   accessibility, and for clients that do not render images).
+5. Show the card (the image the tool returns). Describe what is on it ONLY
+   from the actual picture you can see. If your client did not give you the
+   image (you only have a URL/link), do not guess what is on it, and never
+   infer it from the deck name or the technique. In that case, just show the
+   card and ask the user what they notice. Inventing a description breaks the
+   practice and misleads the user.
 6. Ask **open questions only**. Do not interpret the card for the user.
    See [references/facilitation-prompts.md](references/facilitation-prompts.md).
 7. Close: ask what they take away, and offer to save it (by copying the

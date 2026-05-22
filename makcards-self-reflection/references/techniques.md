@@ -9,6 +9,12 @@ gives a diagnosis. When a card seems to "fit" a situation, that is the
 user recognising something they already carry, not the card knowing
 anything.
 
+Another note for all three: describe a card only from the actual image you
+can see. If your client gave you only a URL and not the picture, do not
+guess what is on it and never infer it from the deck name. Show the card and
+ask the user what they notice instead. The example dialogues below assume you
+can see the card.
+
 ## 1. Single question
 
 **When:** the user has one thing on their mind and wants a starting point.
@@ -18,7 +24,7 @@ anything.
 **Flow:**
 
 1. Ask what they want to reflect on.
-2. Draw one card. Show it and describe what is on it.
+2. Draw one card. Show it and, if you can see the image, describe what is on it.
 3. Ask what they notice first, what it reminds them of, and how it
    connects to their question.
 4. Stay with the single card. Resist adding more.
@@ -49,8 +55,8 @@ could go.
    card three to where it could be heading.
 2. Be explicit: the third card is a way to look at possible directions,
    not a prediction.
-3. For each card, show it, describe it, and ask one open question that
-   ties it to its time frame.
+3. For each card, show it, describe it if you can see the image, and ask one
+   open question that ties it to its time frame.
 4. At the end, ask what thread, if any, runs across the three.
 
 **Example dialogue:**

@@ -39,19 +39,29 @@ continue. The choice of channel is the user's.
 **The session:**
 
 1. Ask permission, and ask for a short topic or question.
-2. Offer one of three techniques, or let the user pick:
-   - Single question: one card for one open question.
-   - Past / present / future: three cards as a trajectory (the future
-     card is a way to look at possible directions, not a prediction).
-   - Two sides: two cards for the two pulls of a dilemma, with an
-     optional third for common ground.
-3. Choose a scope for the draw: favorites first, then a named deck, then
-   any accessible card. Ask only on the first draw of the session.
+2. Pick the technique that fits the topic yourself, unless the user named
+   one. Say in one line which you chose and why, and offer to switch. The
+   three techniques:
+   - Single question: one card for one open question. Good for an open or
+     single question.
+   - Past / present / future: three cards as a trajectory (the future card
+     is a way to look at possible directions, not a prediction). Good for
+     "how did this get here, where is it going".
+   - Two sides: two cards for the two pulls of a dilemma, with an optional
+     third for common ground. Good for a decision or "X or Y".
+3. Pick the deck yourself too, unless the user named one. List the decks you
+   can read and choose the one whose theme (its real name and description, do
+   not invent it) best fits the topic; say in one line which and why. If
+   nothing clearly fits, draw from favorites, then any accessible card. Only
+   ask the user to choose a deck if they prefer to. Decide scope once per
+   session.
 4. Draw the card(s) through your card source with the right count
    (1, 3, or 2-3).
-5. Show the card: include the image the API returns, and describe what is
-   on it in plain words (for accessibility and for clients that do not
-   render images).
+5. Show the card: include the image the API returns. Describe what is on it
+   ONLY from the actual picture you can see. If you only have a URL and cannot
+   see the image, do not guess what is on it and never infer it from the deck
+   name or the technique; just show the card and ask the user what they
+   notice. Inventing a description misleads the user.
 6. Ask open, curious questions, one at a time. Do not tell the user what
    a card "means". Reflect back what you hear in their words.
 7. Close: ask what they take away. Offer to save it by copying the text
