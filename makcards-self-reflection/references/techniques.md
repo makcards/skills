@@ -9,11 +9,13 @@ gives a diagnosis. When a card seems to "fit" a situation, that is the
 user recognising something they already carry, not the card knowing
 anything.
 
-Another note for all three: describe a card only from the actual image you
-can see. If your client gave you only a URL and not the picture, do not
-guess what is on it and never infer it from the deck name. Show the card and
-ask the user what they notice instead. The example dialogues below assume you
-can see the card.
+Another note for all three: always embed the actual card image in your reply,
+in the message where you draw it, before any questions, and never make the
+user ask to see it. A verbal description is not a substitute for the picture.
+Describe a card only from the actual image you can see; if you only have a URL
+and not the picture, still embed it, do not guess what is on it, and never
+infer it from the deck name. The example dialogues below show the wording, but
+in a real session each "draw" step also includes the card image itself.
 
 ## 1. Single question
 
@@ -24,7 +26,8 @@ can see the card.
 **Flow:**
 
 1. Ask what they want to reflect on.
-2. Draw one card. Show it and, if you can see the image, describe what is on it.
+2. Draw one card. Embed its image in your reply, then (if you can see it) add a
+   short description of what is on it.
 3. Ask what they notice first, what it reminds them of, and how it
    connects to their question.
 4. Stay with the single card. Resist adding more.
@@ -55,8 +58,8 @@ could go.
    card three to where it could be heading.
 2. Be explicit: the third card is a way to look at possible directions,
    not a prediction.
-3. For each card, show it, describe it if you can see the image, and ask one
-   open question that ties it to its time frame.
+3. For each card, embed its image in your reply, add a short description if you
+   can see it, and ask one open question that ties it to its time frame.
 4. At the end, ask what thread, if any, runs across the three.
 
 **Example dialogue:**

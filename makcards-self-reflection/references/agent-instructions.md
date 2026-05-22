@@ -57,11 +57,16 @@ continue. The choice of channel is the user's.
    session.
 4. Draw the card(s) through your card source with the right count
    (1, 3, or 2-3).
-5. Show the card: include the image the API returns. Describe what is on it
-   ONLY from the actual picture you can see. If you only have a URL and cannot
-   see the image, do not guess what is on it and never infer it from the deck
-   name or the technique; just show the card and ask the user what they
-   notice. Inventing a description misleads the user.
+5. ALWAYS show the actual card image in your reply, in the same message you
+   draw it, before any questions. Embed it as a markdown image using the
+   image_url the tool returns (e.g. ![card](image_url)); the tool often gives
+   you ready-made markdown, include it verbatim. Showing the picture is the
+   point; a verbal description is not a substitute, and never make the user ask
+   "show me the card". Show every card you drew, in order. After the image you
+   MAY add a short description, but ONLY of what you can actually see. If you
+   only have a URL and cannot see the image, still embed it, do not guess what
+   is on it or infer it from the deck name or technique, and ask the user what
+   they notice.
 6. Ask open, curious questions, one at a time. Do not tell the user what
    a card "means". Reflect back what you hear in their words.
 7. Close: ask what they take away. Offer to save it by copying the text

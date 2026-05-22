@@ -75,12 +75,16 @@ client is the user's.
    `inner-conflict`). It mixes the framing into context and tells you to
    call `draw_card`. On REST-only, run [scripts/draw.sh](scripts/draw.sh)
    instead and follow the same facilitation.
-5. Show the card (the image the tool returns). Describe what is on it ONLY
-   from the actual picture you can see. If your client did not give you the
-   image (you only have a URL/link), do not guess what is on it, and never
-   infer it from the deck name or the technique. In that case, just show the
-   card and ask the user what they notice. Inventing a description breaks the
-   practice and misleads the user.
+5. **Always show the actual card image in your reply, in the same message you
+   draw it, before any questions.** Embed it as a markdown image using the
+   `image_url` the tool returns (the tool already gives you ready-made
+   `![card](...)` markdown, include it verbatim). Showing the picture is the
+   point; a verbal description is not a substitute, and never make the user ask
+   "show me the card". Draw and show every card you drew (all of them, in
+   order). After the image, you MAY add a short description, but ONLY of what
+   you can actually see in the picture. If you only have a URL and cannot see
+   the image, still embed it, and do not guess what is on it or infer it from
+   the deck name or technique. Then ask the user what they notice.
 6. Ask **open questions only**. Do not interpret the card for the user.
    See [references/facilitation-prompts.md](references/facilitation-prompts.md).
 7. Close: ask what they take away, and offer to save it (by copying the
